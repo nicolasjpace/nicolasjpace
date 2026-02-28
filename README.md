@@ -1,7 +1,7 @@
 
 <h3> :man: &nbsp;Nícolas Braz </h3>
 
-- 🌱 &nbsp; I’m currently learning about Rails.
+- 🌱 &nbsp; I’m currently learning about Typescript.
 
 <h3> :rocket: &nbsp;My skills </h3>
 
