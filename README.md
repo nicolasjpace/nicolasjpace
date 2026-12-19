@@ -1,5 +1,5 @@
 
-<h3> :man: &nbsp;Nícolas Braz </h3>
+<h3> :man: &nbsp;Nícolas Pace </h3>
 
 - 🌱 &nbsp; I’m currently learning about Typescript.
 
